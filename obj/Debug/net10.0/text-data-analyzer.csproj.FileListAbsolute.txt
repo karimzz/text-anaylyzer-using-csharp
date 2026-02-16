@@ -1,0 +1,14 @@
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\bin\Debug\net10.0\text-data-analyzer.exe
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\bin\Debug\net10.0\text-data-analyzer.deps.json
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\bin\Debug\net10.0\text-data-analyzer.runtimeconfig.json
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\bin\Debug\net10.0\text-data-analyzer.dll
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\bin\Debug\net10.0\text-data-analyzer.pdb
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.AssemblyInfoInputs.cache
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.AssemblyInfo.cs
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.csproj.CoreCompileInputs.cache
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.dll
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\refint\text-data-analyzer.dll
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.pdb
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\text-data-analyzer.genruntimeconfig.cache
+C:\Users\karim\source\repos\text-data-analyzer\text-data-analyzer\obj\Debug\net10.0\ref\text-data-analyzer.dll
