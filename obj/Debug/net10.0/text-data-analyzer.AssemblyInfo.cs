@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("text-data-analyzer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65bf72a6e649707a2965aa73d8ef4a0c1e06350f")]
 [assembly: System.Reflection.AssemblyProductAttribute("text-data-analyzer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("text-data-analyzer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
